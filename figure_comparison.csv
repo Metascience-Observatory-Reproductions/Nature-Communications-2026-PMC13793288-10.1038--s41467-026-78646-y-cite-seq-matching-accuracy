@@ -1,0 +1,201 @@
+panel,group,statistic,published_read,file_recomputed,difference,n_file_values,n_reproduced
+Fig. 2c,MultiVI,whisker_low,57.01,57.060,-0.05,20,20
+Fig. 2c,MultiVI,q1,58.81,58.808,+0.01,20,20
+Fig. 2c,MultiVI,median,59.77,59.750,+0.02,20,20
+Fig. 2c,MultiVI,q3,60.95,60.973,-0.02,20,20
+Fig. 2c,MultiVI,whisker_high,62.68,62.650,+0.03,20,20
+Fig. 2c,Cobolt,whisker_low,54.94,54.930,+0.01,20,20
+Fig. 2c,Cobolt,q1,56.31,56.258,+0.05,20,20
+Fig. 2c,Cobolt,median,57.63,57.650,-0.02,20,20
+Fig. 2c,Cobolt,q3,58.44,58.395,+0.05,20,20
+Fig. 2c,Cobolt,whisker_high,61.06,61.030,+0.03,20,20
+Fig. 2c,GLUE,whisker_low,61.21,61.230,-0.02,20,20
+Fig. 2c,GLUE,q1,62.35,62.375,-0.02,20,20
+Fig. 2c,GLUE,median,63.02,63.025,-0.01,20,20
+Fig. 2c,GLUE,q3,63.68,63.708,-0.03,20,20
+Fig. 2c,GLUE,whisker_high,64.09,64.050,+0.04,20,20
+Fig. 2c,scMoGNN,whisker_low,66.52,66.530,-0.01,20,20
+Fig. 2c,scMoGNN,q1,68.55,68.550,-0.00,20,20
+Fig. 2c,scMoGNN,median,69.14,69.180,-0.04,20,20
+Fig. 2c,scMoGNN,q3,69.95,69.968,-0.02,20,20
+Fig. 2c,scMoGNN,whisker_high,70.72,70.720,+0.00,20,20
+Fig. 2c,scButterfly,whisker_low,59.88,59.870,+0.01,20,20
+Fig. 2c,scButterfly,q1,60.44,60.432,+0.00,20,20
+Fig. 2c,scButterfly,median,60.69,60.680,+0.01,20,20
+Fig. 2c,scButterfly,q3,60.95,60.955,-0.00,20,20
+Fig. 2c,scButterfly,whisker_high,61.65,61.630,+0.02,20,20
+Fig. 2c,GT,whisker_low,67.40,67.460,-0.06,20,20
+Fig. 2c,GT,q1,68.47,68.477,-0.00,20,20
+Fig. 2c,GT,median,68.84,68.845,-0.00,20,20
+Fig. 2c,GT,q3,69.25,69.255,-0.01,20,20
+Fig. 2c,GT,whisker_high,69.99,70.020,-0.03,20,20
+Fig. 2c,Ours,whisker_low,72.05,72.120,-0.07,20,20
+Fig. 2c,Ours,q1,72.46,72.463,-0.01,20,20
+Fig. 2c,Ours,median,72.75,72.800,-0.05,20,20
+Fig. 2c,Ours,q3,73.49,73.490,-0.00,20,20
+Fig. 2c,Ours,whisker_high,74.34,74.360,-0.02,20,20
+Supp. Fig. 1b ISSAAC-seq,MultiVI,q1,64.96,64.962,-0.01,20,20
+Supp. Fig. 1b ISSAAC-seq,MultiVI,median,66.35,66.352,-0.00,20,20
+Supp. Fig. 1b ISSAAC-seq,MultiVI,q3,67.33,67.316,+0.01,20,20
+Supp. Fig. 1b ISSAAC-seq,CLUE,q1,70.63,70.603,+0.03,20,20
+Supp. Fig. 1b ISSAAC-seq,CLUE,median,71.00,71.004,-0.00,20,20
+Supp. Fig. 1b ISSAAC-seq,CLUE,q3,71.67,71.636,+0.04,20,20
+Supp. Fig. 1b ISSAAC-seq,Cobolt,q1,67.39,67.371,+0.02,20,20
+Supp. Fig. 1b ISSAAC-seq,Cobolt,median,68.96,68.955,+0.00,20,20
+Supp. Fig. 1b ISSAAC-seq,Cobolt,q3,70.63,70.627,+0.00,20,20
+Supp. Fig. 1b ISSAAC-seq,GLUE,q1,73.98,73.980,-0.00,20,20
+Supp. Fig. 1b ISSAAC-seq,GLUE,median,74.72,74.680,+0.04,20,20
+Supp. Fig. 1b ISSAAC-seq,GLUE,q3,75.24,75.223,+0.02,20,20
+Supp. Fig. 1b ISSAAC-seq,scMoGNN,q1,73.26,73.274,-0.01,20,20
+Supp. Fig. 1b ISSAAC-seq,scMoGNN,median,73.61,73.630,-0.02,20,20
+Supp. Fig. 1b ISSAAC-seq,scMoGNN,q3,74.46,74.457,+0.00,20,20
+Supp. Fig. 1b ISSAAC-seq,scMaui,q1,71.09,71.066,+0.02,20,20
+Supp. Fig. 1b ISSAAC-seq,scMaui,median,71.89,71.855,+0.04,20,20
+Supp. Fig. 1b ISSAAC-seq,scMaui,q3,72.46,72.432,+0.02,20,20
+Supp. Fig. 1b ISSAAC-seq,MLP,q1,66.61,66.589,+0.02,20,20
+Supp. Fig. 1b ISSAAC-seq,MLP,median,67.72,67.671,+0.05,20,20
+Supp. Fig. 1b ISSAAC-seq,MLP,q3,68.07,68.026,+0.04,20,20
+Supp. Fig. 1b ISSAAC-seq,GCNII,q1,71.37,71.366,+0.00,20,20
+Supp. Fig. 1b ISSAAC-seq,GCNII,median,72.33,72.361,-0.04,20,20
+Supp. Fig. 1b ISSAAC-seq,GCNII,q3,73.41,73.389,+0.02,20,20
+Supp. Fig. 1b ISSAAC-seq,GraphSAGE,q1,76.61,76.620,-0.01,20,20
+Supp. Fig. 1b ISSAAC-seq,GraphSAGE,median,76.87,76.878,-0.01,20,20
+Supp. Fig. 1b ISSAAC-seq,GraphSAGE,q3,77.15,77.152,-0.00,20,20
+Supp. Fig. 1b ISSAAC-seq,GT,q1,73.09,73.096,-0.01,20,20
+Supp. Fig. 1b ISSAAC-seq,GT,median,73.59,73.548,+0.04,20,20
+Supp. Fig. 1b ISSAAC-seq,GT,q3,73.98,73.956,+0.02,20,20
+Supp. Fig. 1b ISSAAC-seq,Ours,q1,83.87,83.876,-0.01,20,14
+Supp. Fig. 1b ISSAAC-seq,Ours,median,84.37,84.386,-0.02,20,14
+Supp. Fig. 1b ISSAAC-seq,Ours,q3,84.76,84.732,+0.03,20,14
+Supp. Fig. 1b 10xPBMC,MultiVI,q1,59.67,59.658,+0.01,20,20
+Supp. Fig. 1b 10xPBMC,MultiVI,median,60.56,60.550,+0.01,20,20
+Supp. Fig. 1b 10xPBMC,MultiVI,q3,62.53,62.496,+0.03,20,20
+Supp. Fig. 1b 10xPBMC,CLUE,q1,67.17,67.145,+0.03,20,20
+Supp. Fig. 1b 10xPBMC,CLUE,median,69.03,69.063,-0.03,20,20
+Supp. Fig. 1b 10xPBMC,CLUE,q3,70.19,70.126,+0.06,20,20
+Supp. Fig. 1b 10xPBMC,Cobolt,q1,59.37,59.332,+0.04,20,20
+Supp. Fig. 1b 10xPBMC,Cobolt,median,60.86,60.870,-0.02,20,20
+Supp. Fig. 1b 10xPBMC,Cobolt,q3,62.38,62.357,+0.02,20,20
+Supp. Fig. 1b 10xPBMC,GLUE,q1,71.78,71.818,-0.03,20,20
+Supp. Fig. 1b 10xPBMC,GLUE,median,72.64,72.686,-0.05,20,20
+Supp. Fig. 1b 10xPBMC,GLUE,q3,73.31,73.284,+0.02,20,20
+Supp. Fig. 1b 10xPBMC,scMoGNN,q1,71.12,71.141,-0.03,20,20
+Supp. Fig. 1b 10xPBMC,scMoGNN,median,71.64,71.637,-0.00,20,20
+Supp. Fig. 1b 10xPBMC,scMoGNN,q3,72.97,72.960,+0.01,20,20
+Supp. Fig. 1b 10xPBMC,scMaui,q1,61.00,60.966,+0.04,20,20
+Supp. Fig. 1b 10xPBMC,scMaui,median,62.42,62.432,-0.02,20,20
+Supp. Fig. 1b 10xPBMC,scMaui,q3,65.35,65.286,+0.07,20,20
+Supp. Fig. 1b 10xPBMC,MLP,q1,60.19,60.174,+0.01,20,20
+Supp. Fig. 1b 10xPBMC,MLP,median,61.15,61.134,+0.02,20,20
+Supp. Fig. 1b 10xPBMC,MLP,q3,64.09,64.062,+0.03,20,20
+Supp. Fig. 1b 10xPBMC,GCNII,q1,72.53,72.538,-0.01,20,20
+Supp. Fig. 1b 10xPBMC,GCNII,median,73.72,73.746,-0.03,20,20
+Supp. Fig. 1b 10xPBMC,GCNII,q3,74.28,74.231,+0.04,20,20
+Supp. Fig. 1b 10xPBMC,GraphSAGE,q1,75.65,75.662,-0.01,20,20
+Supp. Fig. 1b 10xPBMC,GraphSAGE,median,76.47,76.483,-0.01,20,20
+Supp. Fig. 1b 10xPBMC,GraphSAGE,q3,77.77,77.713,+0.06,20,20
+Supp. Fig. 1b 10xPBMC,GT,q1,77.83,77.894,-0.07,20,20
+Supp. Fig. 1b 10xPBMC,GT,median,78.22,78.117,+0.10,20,20
+Supp. Fig. 1b 10xPBMC,GT,q3,78.61,78.560,+0.05,20,20
+Supp. Fig. 1b 10xPBMC,Ours,q1,88.53,88.547,-0.02,20,13
+Supp. Fig. 1b 10xPBMC,Ours,median,88.85,88.850,-0.00,20,13
+Supp. Fig. 1b 10xPBMC,Ours,q3,89.16,89.129,+0.03,20,13
+Supp. Fig. 1b SHARE-seq,MultiVI,q1,63.61,63.637,-0.03,20,20
+Supp. Fig. 1b SHARE-seq,MultiVI,median,64.91,64.904,+0.01,20,20
+Supp. Fig. 1b SHARE-seq,MultiVI,q3,65.84,65.829,+0.01,20,20
+Supp. Fig. 1b SHARE-seq,CLUE,q1,61.40,61.427,-0.02,20,20
+Supp. Fig. 1b SHARE-seq,CLUE,median,62.65,62.613,+0.04,20,20
+Supp. Fig. 1b SHARE-seq,CLUE,q3,63.58,63.594,-0.02,20,20
+Supp. Fig. 1b SHARE-seq,Cobolt,q1,55.14,55.167,-0.03,20,20
+Supp. Fig. 1b SHARE-seq,Cobolt,median,57.72,57.707,+0.01,20,20
+Supp. Fig. 1b SHARE-seq,Cobolt,q3,60.33,60.304,+0.02,20,20
+Supp. Fig. 1b SHARE-seq,GLUE,q1,66.04,66.066,-0.02,20,20
+Supp. Fig. 1b SHARE-seq,GLUE,median,67.26,67.251,+0.01,20,20
+Supp. Fig. 1b SHARE-seq,GLUE,q3,67.81,67.815,-0.00,20,20
+Supp. Fig. 1b SHARE-seq,scMoGNN,q1,69.58,69.576,+0.01,20,20
+Supp. Fig. 1b SHARE-seq,scMoGNN,median,70.45,70.439,+0.02,20,20
+Supp. Fig. 1b SHARE-seq,scMoGNN,q3,71.76,71.776,-0.02,20,20
+Supp. Fig. 1b SHARE-seq,scMaui,q1,64.42,64.431,-0.01,20,20
+Supp. Fig. 1b SHARE-seq,scMaui,median,65.67,65.629,+0.04,20,20
+Supp. Fig. 1b SHARE-seq,scMaui,q3,66.45,66.497,-0.05,20,20
+Supp. Fig. 1b SHARE-seq,MLP,q1,58.68,58.711,-0.04,20,20
+Supp. Fig. 1b SHARE-seq,MLP,median,59.08,59.094,-0.01,20,20
+Supp. Fig. 1b SHARE-seq,MLP,q3,59.43,59.441,-0.01,20,20
+Supp. Fig. 1b SHARE-seq,GCNII,q1,68.89,68.923,-0.03,20,20
+Supp. Fig. 1b SHARE-seq,GCNII,median,70.02,70.032,-0.01,20,20
+Supp. Fig. 1b SHARE-seq,GCNII,q3,70.66,70.660,-0.00,20,20
+Supp. Fig. 1b SHARE-seq,GraphSAGE,q1,67.55,67.544,+0.01,20,20
+Supp. Fig. 1b SHARE-seq,GraphSAGE,median,67.93,67.941,-0.01,20,20
+Supp. Fig. 1b SHARE-seq,GraphSAGE,q3,68.63,68.633,-0.01,20,20
+Supp. Fig. 1b SHARE-seq,GT,q1,71.85,71.883,-0.04,20,20
+Supp. Fig. 1b SHARE-seq,GT,median,72.37,72.336,+0.03,20,20
+Supp. Fig. 1b SHARE-seq,GT,q3,72.44,72.425,+0.02,20,20
+Supp. Fig. 1b SHARE-seq,Ours,q1,79.61,79.584,+0.02,20,16
+Supp. Fig. 1b SHARE-seq,Ours,median,79.83,79.879,-0.05,20,16
+Supp. Fig. 1b SHARE-seq,Ours,q3,80.04,80.063,-0.02,20,16
+Supp. Fig. 1b SNARE-seq,MultiVI,q1,55.90,55.914,-0.02,20,20
+Supp. Fig. 1b SNARE-seq,MultiVI,median,56.71,56.713,-0.00,20,20
+Supp. Fig. 1b SNARE-seq,MultiVI,q3,57.91,57.916,-0.00,20,20
+Supp. Fig. 1b SNARE-seq,CLUE,q1,58.12,58.129,-0.01,20,20
+Supp. Fig. 1b SNARE-seq,CLUE,median,59.16,59.193,-0.03,20,20
+Supp. Fig. 1b SNARE-seq,CLUE,q3,59.95,59.956,-0.00,20,20
+Supp. Fig. 1b SNARE-seq,Cobolt,q1,56.94,56.962,-0.02,20,20
+Supp. Fig. 1b SNARE-seq,Cobolt,median,57.85,57.853,-0.01,20,20
+Supp. Fig. 1b SNARE-seq,Cobolt,q3,58.28,58.287,-0.01,20,20
+Supp. Fig. 1b SNARE-seq,GLUE,q1,64.15,64.143,+0.01,20,20
+Supp. Fig. 1b SNARE-seq,GLUE,median,64.83,64.827,+0.00,20,20
+Supp. Fig. 1b SNARE-seq,GLUE,q3,65.56,65.559,-0.00,20,20
+Supp. Fig. 1b SNARE-seq,scMoGNN,q1,67.96,67.974,-0.01,20,20
+Supp. Fig. 1b SNARE-seq,scMoGNN,median,68.68,68.678,+0.01,20,20
+Supp. Fig. 1b SNARE-seq,scMoGNN,q3,69.52,69.537,-0.01,20,20
+Supp. Fig. 1b SNARE-seq,scMaui,q1,57.85,57.838,+0.01,20,20
+Supp. Fig. 1b SNARE-seq,scMaui,median,58.62,58.617,-0.00,20,20
+Supp. Fig. 1b SNARE-seq,scMaui,q3,59.09,59.096,-0.00,20,20
+Supp. Fig. 1b SNARE-seq,MLP,q1,53.45,53.472,-0.03,20,20
+Supp. Fig. 1b SNARE-seq,MLP,median,54.58,54.583,-0.00,20,20
+Supp. Fig. 1b SNARE-seq,MLP,q3,55.24,55.239,-0.00,20,20
+Supp. Fig. 1b SNARE-seq,GCNII,q1,62.56,62.571,-0.01,20,20
+Supp. Fig. 1b SNARE-seq,GCNII,median,63.04,63.029,+0.01,20,20
+Supp. Fig. 1b SNARE-seq,GCNII,q3,63.63,63.638,-0.01,20,20
+Supp. Fig. 1b SNARE-seq,GraphSAGE,q1,65.71,65.710,+0.00,20,20
+Supp. Fig. 1b SNARE-seq,GraphSAGE,median,66.38,66.395,-0.01,20,20
+Supp. Fig. 1b SNARE-seq,GraphSAGE,q3,66.54,66.535,+0.01,20,20
+Supp. Fig. 1b SNARE-seq,GT,q1,68.19,68.183,+0.00,20,20
+Supp. Fig. 1b SNARE-seq,GT,median,68.64,68.666,-0.03,20,20
+Supp. Fig. 1b SNARE-seq,GT,q3,68.93,68.932,+0.00,20,20
+Supp. Fig. 1b SNARE-seq,Ours,q1,73.15,73.208,-0.06,20,16
+Supp. Fig. 1b SNARE-seq,Ours,median,73.47,73.481,-0.01,20,16
+Supp. Fig. 1b SNARE-seq,Ours,q3,73.72,73.745,-0.03,20,16
+Supp. Fig. 1b 10xMultiome,MultiVI,q1,68.20,68.227,-0.02,20,20
+Supp. Fig. 1b 10xMultiome,MultiVI,median,68.88,68.899,-0.02,20,20
+Supp. Fig. 1b 10xMultiome,MultiVI,q3,69.82,69.848,-0.03,20,20
+Supp. Fig. 1b 10xMultiome,CLUE,q1,73.31,73.333,-0.03,20,20
+Supp. Fig. 1b 10xMultiome,CLUE,median,73.78,73.806,-0.03,20,20
+Supp. Fig. 1b 10xMultiome,CLUE,q3,74.82,74.842,-0.02,20,20
+Supp. Fig. 1b 10xMultiome,Cobolt,q1,70.55,70.589,-0.04,20,20
+Supp. Fig. 1b 10xMultiome,Cobolt,median,71.07,71.123,-0.06,20,20
+Supp. Fig. 1b 10xMultiome,Cobolt,q3,71.59,71.598,-0.01,20,20
+Supp. Fig. 1b 10xMultiome,GLUE,q1,76.17,76.185,-0.01,20,20
+Supp. Fig. 1b 10xMultiome,GLUE,median,76.99,77.031,-0.04,20,20
+Supp. Fig. 1b 10xMultiome,GLUE,q3,77.28,77.320,-0.04,20,20
+Supp. Fig. 1b 10xMultiome,scMoGNN,q1,74.87,74.905,-0.04,20,20
+Supp. Fig. 1b 10xMultiome,scMoGNN,median,75.49,75.513,-0.02,20,20
+Supp. Fig. 1b 10xMultiome,scMoGNN,q3,76.07,76.126,-0.06,20,20
+Supp. Fig. 1b 10xMultiome,scMaui,q1,74.14,74.179,-0.04,20,20
+Supp. Fig. 1b 10xMultiome,scMaui,median,74.66,74.716,-0.05,20,20
+Supp. Fig. 1b 10xMultiome,scMaui,q3,75.29,75.344,-0.06,20,20
+Supp. Fig. 1b 10xMultiome,MLP,q1,68.78,68.797,-0.02,20,20
+Supp. Fig. 1b 10xMultiome,MLP,median,69.51,69.550,-0.04,20,20
+Supp. Fig. 1b 10xMultiome,MLP,q3,71.80,71.820,-0.02,20,20
+Supp. Fig. 1b 10xMultiome,GCNII,q1,76.05,76.095,-0.04,20,20
+Supp. Fig. 1b 10xMultiome,GCNII,median,76.29,76.308,-0.02,20,20
+Supp. Fig. 1b 10xMultiome,GCNII,q3,76.95,76.966,-0.01,20,20
+Supp. Fig. 1b 10xMultiome,GraphSAGE,q1,79.82,79.865,-0.05,20,20
+Supp. Fig. 1b 10xMultiome,GraphSAGE,median,80.96,81.005,-0.04,20,20
+Supp. Fig. 1b 10xMultiome,GraphSAGE,q3,82.37,82.396,-0.03,20,20
+Supp. Fig. 1b 10xMultiome,GT,q1,80.13,80.181,-0.05,20,20
+Supp. Fig. 1b 10xMultiome,GT,median,80.44,80.469,-0.03,20,20
+Supp. Fig. 1b 10xMultiome,GT,q3,80.86,80.870,-0.01,20,20
+Supp. Fig. 1b 10xMultiome,Ours,q1,90.08,90.111,-0.03,20,10
+Supp. Fig. 1b 10xMultiome,Ours,median,90.39,90.445,-0.05,20,10
+Supp. Fig. 1b 10xMultiome,Ours,q3,90.81,90.852,-0.04,20,10

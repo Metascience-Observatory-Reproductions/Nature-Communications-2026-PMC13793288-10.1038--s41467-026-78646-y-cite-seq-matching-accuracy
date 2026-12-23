@@ -1,0 +1,4 @@
+sheet_row,statistic,MultiVI,Cobolt,GLUE,scMoGNN,scButterfly,GT,Ours
+22,Mean,59.85,57.64,62.97,69.12,60.73,68.92,72.98
+23,Std,1.54,1.55,0.82,1.11,0.41,1.02,0.64
+24,P-value,4.11e-23,1.16e-24,1.81e-32,2.48e-14,2.27e-37,4.73e-16,/
