@@ -26,6 +26,10 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402
 
+import fetch_sources
+
+fetch_sources.fetch()   # downloads what this script reads into sources/, if it is not there
+
 HERE = Path(__file__).resolve().parent
 ARTICLE = HERE / "sources" / "10.1038--s41467-026-78646-y.pdf"
 SUPP = HERE / "sources" / "41467_2026_78646_MOESM1_ESM.pdf"

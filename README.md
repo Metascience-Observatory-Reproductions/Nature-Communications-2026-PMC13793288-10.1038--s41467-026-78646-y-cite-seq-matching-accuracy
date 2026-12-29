@@ -322,6 +322,7 @@ cover the rest of the reproduction.
 | `compare.csv` | published, generated (exact) and difference for every cell, with a `claimed` flag |
 | `checks.py` | summaries, P values, centre ranges, the "Ours" cells and the figure comparison (observations 1-13) |
 | `make_overlays.py` | reads Fig. 2c and Supplementary Fig. 1b from the PDFs, measures the boxes, writes `figure_comparison.csv` and the overlays |
+| `fetch_sources.py` | downloads the published PDFs that the figure scripts read into `sources/` (public PMC Open Access copy, SHA-256 checked); the scripts call it themselves |
 | `figure_comparison.csv` | published vs recomputed box statistics for Fig. 2c and Supplementary Fig. 1b |
 | `overlays/` | Fig. 2c and Supplementary Fig. 1b as published and with the file's values drawn on top |
 | `screen/` | `rngdetect screen` inputs and output for the other Source Data sheets |
@@ -334,7 +335,7 @@ cover the rest of the reproduction.
 pip install -r requirements.txt
 python replay.py
 python checks.py
-python make_overlays.py
+python make_overlays.py   # first downloads what it reads into sources/ (fetch_sources.py)
 cd rngdetect_replay_kit && python replay.py
 ```
 
